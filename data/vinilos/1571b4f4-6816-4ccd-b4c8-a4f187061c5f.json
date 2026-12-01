@@ -10,7 +10,8 @@
   "coverCondition": "EX",
   "vinylCondition": "EX",
   "priceARS": 30000,
-  "availability": "available",
+  "availability": "sold",
   "published": true,
-  "cover": "assets/catalogo/steevie-ra.jpg"
+  "cover": "assets/catalogo/steevie-ra.jpg",
+  "extras": []
 }

@@ -9,7 +9,8 @@
   "coverCondition": "VG+",
   "vinylCondition": "EX",
   "priceARS": 35000,
-  "availability": "available",
+  "availability": "sold",
   "published": true,
-  "cover": "assets/catalogo/john-mayall-the-last.jpg"
+  "cover": "assets/catalogo/john-mayall-the-last.jpg",
+  "extras": []
 }

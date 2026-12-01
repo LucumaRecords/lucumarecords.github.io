@@ -11,7 +11,8 @@
   "vinylCondition": "EX-",
   "otherExtras": "c/ nylon y sticker original",
   "priceARS": 30000,
-  "availability": "available",
+  "availability": "sold",
   "published": true,
-  "cover": "assets/catalogo/jerry-lee.jpg"
+  "cover": "assets/catalogo/jerry-lee.jpg",
+  "extras": []
 }

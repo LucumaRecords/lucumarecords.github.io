@@ -10,7 +10,8 @@
   "coverCondition": "EX-",
   "vinylCondition": "VG+",
   "priceARS": 25000,
-  "availability": "available",
+  "availability": "sold",
   "published": true,
-  "cover": "assets/catalogo/steppen.jpg"
+  "cover": "assets/catalogo/steppen.jpg",
+  "extras": []
 }

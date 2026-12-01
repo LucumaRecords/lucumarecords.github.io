@@ -10,7 +10,8 @@
   "coverCondition": "EX",
   "vinylCondition": "EX",
   "priceARS": 35000,
-  "availability": "available",
+  "availability": "sold",
   "published": true,
-  "cover": "assets/catalogo/john-mayall-turning.jpg"
+  "cover": "assets/catalogo/john-mayall-turning.jpg",
+  "extras": []
 }

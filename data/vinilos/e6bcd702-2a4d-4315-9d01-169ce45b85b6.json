@@ -11,7 +11,8 @@
   "coverCondition": "VG+",
   "vinylCondition": "EX-/EX",
   "priceARS": 35000,
-  "availability": "available",
+  "availability": "sold",
   "published": true,
-  "cover": "assets/catalogo/winter.jpg"
+  "cover": "assets/catalogo/winter.jpg",
+  "extras": []
 }

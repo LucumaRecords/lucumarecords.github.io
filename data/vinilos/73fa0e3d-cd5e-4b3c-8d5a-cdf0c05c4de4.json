@@ -1,6 +1,9 @@
 {
+  "id": "73fa0e3d-cd5e-4b3c-8d5a-cdf0c05c4de4",
   "artist": "The Beatles",
   "album": "White Album",
+  "collection": "rock-internacional",
+  "classificationPending": false,
   "country": "USA",
   "editionType": "Edición USA de los años 70",
   "coverCondition": "VG (entera pero con manchitas de desgaste)",
@@ -11,6 +14,7 @@
   ],
   "otherExtras": "Sello Apple Records 🍏",
   "priceARS": 65000,
-  "id": "73fa0e3d-cd5e-4b3c-8d5a-cdf0c05c4de4",
-  "published": false
+  "availability": "available",
+  "published": true,
+  "cover": "assets/catalogo/beatles.jpg"
 }

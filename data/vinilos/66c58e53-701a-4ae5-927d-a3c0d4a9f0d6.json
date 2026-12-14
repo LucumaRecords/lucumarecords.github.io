@@ -2,6 +2,8 @@
   "id": "66c58e53-701a-4ae5-927d-a3c0d4a9f0d6",
   "artist": "Lenny Kravitz",
   "album": "Mama Said",
+  "collection": "rock-internacional",
+  "classificationPending": false,
   "country": "España",
   "year": 1991,
   "editionType": "Edición española 1991",
@@ -11,5 +13,7 @@
     "insert"
   ],
   "priceARS": 130000,
-  "published": false
+  "availability": "sold",
+  "published": true,
+  "cover": "assets/catalogo/1.jpg"
 }

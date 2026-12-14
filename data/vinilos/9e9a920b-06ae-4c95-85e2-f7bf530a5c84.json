@@ -2,6 +2,8 @@
   "id": "9e9a920b-06ae-4c95-85e2-f7bf530a5c84",
   "artist": "U2",
   "album": "Achtung Baby",
+  "collection": "rock-internacional",
+  "classificationPending": false,
   "country": "Brasil",
   "year": 1991,
   "editionType": "Edición brasileña 1991",
@@ -11,5 +13,7 @@
     "insert"
   ],
   "priceARS": 100000,
-  "published": false
+  "availability": "sold",
+  "published": true,
+  "cover": "assets/catalogo/2.jpg"
 }

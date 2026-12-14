@@ -1,12 +1,18 @@
 {
+  "id": "f8e04cf8-755b-4521-b2d6-3a8d5fb1eb34",
   "artist": "Creedence Clearwater Revival",
   "album": "Cosmo’s Factory",
+  "genre": "Country Rock",
+  "collection": "rock-internacional",
+  "classificationPending": false,
   "country": "Europa",
   "year": 2008,
   "editionType": "Edición europea 2008",
   "coverCondition": "NM",
   "vinylCondition": "NM",
-  "priceARS": 50000,
-  "id": "f8e04cf8-755b-4521-b2d6-3a8d5fb1eb34",
-  "published": false
+  "priceARS": 45000,
+  "availability": "available",
+  "published": true,
+  "cover": "assets/catalogo/ccr.jpg",
+  "extras": []
 }

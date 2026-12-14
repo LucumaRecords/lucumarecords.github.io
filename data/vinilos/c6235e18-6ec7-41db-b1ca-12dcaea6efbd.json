@@ -1,6 +1,9 @@
 {
+  "id": "c6235e18-6ec7-41db-b1ca-12dcaea6efbd",
   "artist": "Bee Gees",
   "album": "Spirits Having Flown",
+  "collection": "pop",
+  "classificationPending": false,
   "country": "USA",
   "year": 1979,
   "editionType": "Edición USA 1979",
@@ -12,6 +15,6 @@
   ],
   "otherExtras": "Hoja de merchandising oficial",
   "priceARS": 25000,
-  "id": "c6235e18-6ec7-41db-b1ca-12dcaea6efbd",
-  "published": false
+  "published": true,
+  "cover": "assets/catalogo/bee-gees.jpg"
 }

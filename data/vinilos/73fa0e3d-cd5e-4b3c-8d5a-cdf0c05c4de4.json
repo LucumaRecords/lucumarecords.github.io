@@ -1,0 +1,16 @@
+{
+  "artist": "The Beatles",
+  "album": "White Album",
+  "country": "USA",
+  "editionType": "Edición USA de los años 70",
+  "coverCondition": "VG (entera pero con manchitas de desgaste)",
+  "vinylCondition": "VG/VG+ (si bien suenan VG/VG+, al final de A7 hay una marquita que le genera 2 tocs. Posee marcas superficiales que no afectan la reproducción)",
+  "extras": [
+    "gatefold",
+    "doble-lp"
+  ],
+  "otherExtras": "Sello Apple Records 🍏",
+  "priceARS": 65000,
+  "id": "73fa0e3d-cd5e-4b3c-8d5a-cdf0c05c4de4",
+  "published": false
+}

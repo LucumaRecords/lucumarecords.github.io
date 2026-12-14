@@ -1,0 +1,16 @@
+{
+  "artist": "U2",
+  "album": "The Joshua Tree",
+  "country": "USA",
+  "year": 1987,
+  "editionType": "Edición USA 1987",
+  "coverCondition": "VG++",
+  "vinylCondition": "VG+",
+  "extras": [
+    "gatefold",
+    "insert"
+  ],
+  "priceARS": 60000,
+  "id": "68e5c8ca-9ab0-4ad2-aaa8-10a2ab9af4b1",
+  "published": false
+}

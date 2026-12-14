@@ -1,6 +1,8 @@
 {
+  "id": "29284235-4ae5-4887-ace5-0ffdb7844170",
   "artist": "Kenny Rogers",
   "album": "Eyes That See in The Dark",
+  "classificationPending": false,
   "country": "USA",
   "year": 1983,
   "editionType": "Edición USA 1983",
@@ -11,6 +13,7 @@
   ],
   "otherExtras": "Sticker y nylon original",
   "priceARS": 25000,
-  "id": "29284235-4ae5-4887-ace5-0ffdb7844170",
-  "published": false
+  "availability": "available",
+  "published": true,
+  "cover": "assets/catalogo/kenny-eyes.jpg"
 }

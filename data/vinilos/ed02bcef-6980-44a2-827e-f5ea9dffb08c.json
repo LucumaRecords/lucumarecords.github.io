@@ -1,6 +1,10 @@
 {
+  "id": "ed02bcef-6980-44a2-827e-f5ea9dffb08c",
   "artist": "Kenny Rogers",
   "album": "Kenny",
+  "genre": "Otros",
+  "collection": "otros",
+  "classificationPending": false,
   "country": "USA",
   "year": 1979,
   "editionType": "Edición USA 1979",
@@ -11,6 +15,7 @@
     "insert"
   ],
   "priceARS": 25000,
-  "id": "ed02bcef-6980-44a2-827e-f5ea9dffb08c",
-  "published": false
+  "availability": "available",
+  "published": true,
+  "cover": "assets/catalogo/kenny.jpg"
 }

@@ -11,7 +11,8 @@
   "coverCondition": "VG",
   "vinylCondition": "VG+",
   "priceARS": 15000,
-  "availability": "available",
+  "availability": "sold",
   "published": true,
-  "cover": "assets/catalogo/bolton.jpg"
+  "cover": "assets/catalogo/bolton.jpg",
+  "extras": []
 }

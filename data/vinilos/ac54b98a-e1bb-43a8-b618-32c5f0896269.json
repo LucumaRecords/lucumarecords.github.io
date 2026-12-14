@@ -11,7 +11,8 @@
   "coverCondition": "VG++",
   "vinylCondition": "EX-",
   "priceARS": 30000,
-  "availability": "available",
+  "availability": "sold",
   "published": true,
-  "cover": "assets/catalogo/black-box.jpg"
+  "cover": "assets/catalogo/black-box.jpg",
+  "extras": []
 }

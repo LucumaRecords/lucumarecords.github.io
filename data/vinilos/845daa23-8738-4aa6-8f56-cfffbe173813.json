@@ -1,16 +1,20 @@
 {
+  "id": "845daa23-8738-4aa6-8f56-cfffbe173813",
   "artist": "ABBA",
   "album": "Super Trouper",
+  "collection": "pop",
+  "classificationPending": false,
   "country": "USA",
   "year": 1980,
   "editionType": "Edición USA 1980",
   "coverCondition": "EX",
-  "vinylCondition": "VG+/VG++",
+  "vinylCondition": "VG+",
   "extras": [
     "insert"
   ],
   "otherExtras": "Sticker y nylon original",
-  "priceARS": 30000,
-  "id": "845daa23-8738-4aa6-8f56-cfffbe173813",
-  "published": false
+  "priceARS": 25000,
+  "availability": "available",
+  "published": true,
+  "cover": "assets/catalogo/abba-super.jpg"
 }

@@ -1,12 +1,18 @@
 {
+  "id": "f6a7bda1-aaee-4bde-ac2e-05b0165e677c",
   "artist": "Neil Young",
   "album": "Life",
+  "genre": "Country Rock",
+  "collection": "rock-internacional",
+  "classificationPending": false,
   "country": "USA",
   "year": 1987,
   "editionType": "Edición USA 1987",
   "coverCondition": "NM",
   "vinylCondition": "EX",
   "priceARS": 55000,
-  "id": "f6a7bda1-aaee-4bde-ac2e-05b0165e677c",
-  "published": false
+  "availability": "available",
+  "published": true,
+  "cover": "assets/catalogo/neil.jpg",
+  "extras": []
 }
